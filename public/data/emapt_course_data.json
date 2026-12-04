@@ -1,0 +1,397 @@
+{
+  "course_name": "Mobile Application Penetration Tester (eMAPT prep.)",
+  "total_sections": 3,
+  "total_lectures": 73,
+  "total_duration": "30h 11m",
+  "sections": [
+    {
+      "id": 1,
+      "title": "Android fundamentals",
+      "lectures": [
+        {
+          "num": "1.1",
+          "title": "Android Architecture",
+          "duration": "30:11"
+        },
+        {
+          "num": "1.2",
+          "title": "Android Security Features",
+          "duration": "24:29"
+        },
+        {
+          "num": "1.3",
+          "title": "Java For Android",
+          "duration": "31:27"
+        },
+        {
+          "num": "1.4",
+          "title": "Java For Android",
+          "duration": "39:48"
+        },
+        {
+          "num": "1.5",
+          "title": "Android Studio",
+          "duration": "31:17"
+        },
+        {
+          "num": "1.6",
+          "title": "Intents",
+          "duration": "32:44"
+        },
+        {
+          "num": "1.7",
+          "title": "Put Extra For Intent",
+          "duration": "24:40"
+        },
+        {
+          "num": "1.8",
+          "title": "Implicit Intent",
+          "duration": "22:15"
+        },
+        {
+          "num": "1.9",
+          "title": "WebView",
+          "duration": "30:00"
+        },
+        {
+          "num": "1.10",
+          "title": "Java For Android",
+          "duration": "45:21"
+        },
+        {
+          "num": "1.11",
+          "title": "Shared Preferences",
+          "duration": "36:39"
+        },
+        {
+          "num": "1.12",
+          "title": "Activities",
+          "duration": "21:30"
+        },
+        {
+          "num": "1.13",
+          "title": "Service",
+          "duration": "28:28"
+        },
+        {
+          "num": "1.14",
+          "title": "Askpermissions",
+          "duration": "24:24"
+        },
+        {
+          "num": "1.15",
+          "title": "Deeplink",
+          "duration": "28:45"
+        },
+        {
+          "num": "1.16",
+          "title": "Read write Permissions",
+          "duration": "30:13"
+        },
+        {
+          "num": "1.17",
+          "title": "BAAS",
+          "duration": "59:02"
+        },
+        {
+          "num": "1.18",
+          "title": "Adb Connect",
+          "duration": "30:27"
+        },
+        {
+          "num": "1.19",
+          "title": "Find APK",
+          "duration": "36:16"
+        },
+        {
+          "num": "1.20",
+          "title": "Static Analysis",
+          "duration": "27:19"
+        },
+        {
+          "num": "1.21",
+          "title": "Static Analysis",
+          "duration": "25:25"
+        },
+        {
+          "num": "1.22",
+          "title": "Static Analysis",
+          "duration": "31:41"
+        }
+      ],
+      "total_time": "11h 32m",
+      "total_seconds": 41541
+    },
+    {
+      "id": 2,
+      "title": "Static Analysis",
+      "lectures": [
+        {
+          "num": "2.1",
+          "title": "Mobile Static Analysis Roadmap",
+          "duration": "17:58"
+        },
+        {
+          "num": "2.2",
+          "title": "Mobile Static Analysis Basics",
+          "duration": "38:53"
+        },
+        {
+          "num": "2.3",
+          "title": "Mobile Static Practical Native",
+          "duration": "27:04"
+        },
+        {
+          "num": "2.4",
+          "title": "Smali Code",
+          "duration": "21:33"
+        },
+        {
+          "num": "2.5",
+          "title": "Smali Code",
+          "duration": "21:33"
+        },
+        {
+          "num": "2.6",
+          "title": "Smali Code",
+          "duration": "12:49"
+        },
+        {
+          "num": "2.7",
+          "title": "Smali Code",
+          "duration": "22:36"
+        },
+        {
+          "num": "2.8",
+          "title": "Static Hybrid",
+          "duration": "23:46"
+        },
+        {
+          "num": "2.9",
+          "title": "Analyzing React Native",
+          "duration": "22:53"
+        },
+        {
+          "num": "2.10",
+          "title": "DotNet Static Analysis",
+          "duration": "22:46"
+        },
+        {
+          "num": "2.11",
+          "title": "Flutter Static Analysis",
+          "duration": "21:24"
+        },
+        {
+          "num": "2.12",
+          "title": "Weak Encryption",
+          "duration": "34:04"
+        },
+        {
+          "num": "2.13",
+          "title": "Exported Activities",
+          "duration": "28:59"
+        },
+        {
+          "num": "2.14",
+          "title": "Analyzer",
+          "duration": "07:25"
+        },
+        {
+          "num": "2.15",
+          "title": "MobSf Framwork",
+          "duration": "22:27"
+        },
+        {
+          "num": "2.16",
+          "title": "Exported Broadcastreciver",
+          "duration": "22:48"
+        },
+        {
+          "num": "2.17",
+          "title": "Exported Service",
+          "duration": "21:12"
+        },
+        {
+          "num": "2.18",
+          "title": "Exported Provider",
+          "duration": "24:54"
+        },
+        {
+          "num": "2.19",
+          "title": "Deeplink Exploition",
+          "duration": "31:45"
+        },
+        {
+          "num": "2.20",
+          "title": "Insecure Data Storage",
+          "duration": "24:55"
+        },
+        {
+          "num": "2.21",
+          "title": "Weak Crypto",
+          "duration": "17:34"
+        },
+        {
+          "num": "2.22",
+          "title": "Weak Network Configuration",
+          "duration": "11:23"
+        }
+      ],
+      "total_time": "8h 20m",
+      "total_seconds": 30041
+    },
+    {
+      "id": 3,
+      "title": "Dynamic Analysis & Runtime Vulnerabilities",
+      "lectures": [
+        {
+          "num": "3.1",
+          "title": "Dynamic Analysis Overview",
+          "duration": "18:22"
+        },
+        {
+          "num": "3.2",
+          "title": "Introduction to Hooking & Frida",
+          "duration": "16:20"
+        },
+        {
+          "num": "3.3",
+          "title": "Frida Hooking",
+          "duration": "25:17"
+        },
+        {
+          "num": "3.4",
+          "title": "Debug Logcat",
+          "duration": "09:23"
+        },
+        {
+          "num": "3.5",
+          "title": "Drozer",
+          "duration": "16:44"
+        },
+        {
+          "num": "3.6",
+          "title": "Bypass Login Frida",
+          "duration": "23:56"
+        },
+        {
+          "num": "3.7",
+          "title": "Objection",
+          "duration": "17:16"
+        },
+        {
+          "num": "3.8",
+          "title": "Rootdetection",
+          "duration": "24:00"
+        },
+        {
+          "num": "3.9",
+          "title": "SSL Pinning",
+          "duration": "22:55"
+        },
+        {
+          "num": "3.10",
+          "title": "Configure Burpsuite",
+          "duration": "23:44"
+        },
+        {
+          "num": "3.11",
+          "title": "Ssl Pinning Bypass",
+          "duration": "19:59"
+        },
+        {
+          "num": "3.12",
+          "title": "Goodlab Target",
+          "duration": "25:34"
+        },
+        {
+          "num": "3.13",
+          "title": "Anti-Frida",
+          "duration": "05:45"
+        },
+        {
+          "num": "3.14",
+          "title": "Medusa",
+          "duration": "15:23"
+        },
+        {
+          "num": "3.15",
+          "title": "Biometric",
+          "duration": "26:51"
+        },
+        {
+          "num": "3.16",
+          "title": "Deep-hooking",
+          "duration": "25:16"
+        },
+        {
+          "num": "3.17",
+          "title": "Deep Hooking Lab12.1",
+          "duration": "20:15"
+        },
+        {
+          "num": "3.18",
+          "title": "Deep Hook Lab12.2",
+          "duration": "23:45"
+        },
+        {
+          "num": "3.19",
+          "title": "Hook 12.3",
+          "duration": "22:01"
+        },
+        {
+          "num": "3.20",
+          "title": "Hook 12.4",
+          "duration": "14:07"
+        },
+        {
+          "num": "3.21",
+          "title": "Hook Cryptofunction",
+          "duration": "23:31"
+        },
+        {
+          "num": "3.22",
+          "title": "Storage Monitoring",
+          "duration": "31:16"
+        },
+        {
+          "num": "3.23",
+          "title": "Memory Dump",
+          "duration": "21:13"
+        },
+        {
+          "num": "3.24",
+          "title": "Memory Dump Objection",
+          "duration": "05:05"
+        },
+        {
+          "num": "3.25",
+          "title": "Native Hook Monitor",
+          "duration": "38:16"
+        },
+        {
+          "num": "3.26",
+          "title": "Native Hooking",
+          "duration": "28:29"
+        },
+        {
+          "num": "3.27",
+          "title": "Native Root Hooklv1",
+          "duration": "27:00"
+        },
+        {
+          "num": "3.28",
+          "title": "Confused Debuty",
+          "duration": "23:33"
+        },
+        {
+          "num": "3.29",
+          "title": "Assembling-The-Pieces",
+          "duration": "22:49"
+        }
+      ],
+      "total_time": "10h 18m",
+      "total_seconds": 37085
+    }
+  ]
+}

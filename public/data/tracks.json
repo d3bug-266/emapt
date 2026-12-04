@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "id": "hextree-android",
+      "name": "Hextree Android",
+      "provider": "Hextree",
+      "url": "https://app.hextree.io",
+      "primaryType": "course",
+      "doneLabel": "Completed",
+      "typeLabels": {
+        "course": [
+          "course",
+          "courses"
+        ],
+        "lab": [
+          "lab",
+          "labs"
+        ]
+      },
+      "items": [
+        {
+          "id": "hx-first-android-app",
+          "title": "Your First Android App",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/first-android-app",
+          "initial": {
+            "status": "done",
+            "at": "2026-11-24T12:00:00+02:00"
+          }
+        },
+        {
+          "id": "hx-research-device-setup",
+          "title": "Research Device & Emulator Setup",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/research-device-setup",
+          "initial": {
+            "status": "done",
+            "at": "2026-11-27T12:00:00+02:00"
+          }
+        },
+        {
+          "id": "hx-reverse-android-apps",
+          "title": "Reverse Engineering Android Apps",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/reverse-android-apps",
+          "initial": {
+            "status": "done",
+            "at": "2026-11-28T12:00:00+02:00"
+          }
+        },
+        {
+          "id": "hx-network-interception",
+          "title": "Network Interception",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/network-interception"
+        },
+        {
+          "id": "hx-dynamic-instrumentation",
+          "title": "Dynamic Instrumentation",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-dynamic-instrumentation"
+        },
+        {
+          "id": "hx-intent-attack-surface",
+          "title": "Intent Attack Surface",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/intent-threat-surface",
+          "initial": {
+            "status": "progress",
+            "pct": 0
+          }
+        },
+        {
+          "id": "hx-android-permissions",
+          "title": "Android Permissions",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-permissions"
+        },
+        {
+          "id": "hx-broadcast-receivers",
+          "title": "Broadcast Receivers",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/broadcast-receivers"
+        },
+        {
+          "id": "hx-content-fileprovider",
+          "title": "Content- and FileProvider",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/content-provider"
+        },
+        {
+          "id": "hx-android-services",
+          "title": "Android Services",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-services"
+        },
+        {
+          "id": "hx-insecure-storage",
+          "title": "Android (Insecure) Storage",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/insecure-storage"
+        },
+        {
+          "id": "hx-webviews-customtabs",
+          "title": "WebViews and CustomTabs",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-webviews"
+        },
+        {
+          "id": "hx-bluetooth-re-basics",
+          "title": "Bluetooth Reverse Engineering Basics",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-bluetooth-reversing",
+          "initial": {
+            "status": "done",
+            "at": "2026-12-01T12:00:00+02:00"
+          }
+        },
+        {
+          "id": "hx-android-bug-bounty",
+          "title": "Android Bug Bounty",
+          "type": "course",
+          "url": "https://app.hextree.io/courses/android-bugbounty",
+          "initial": {
+            "status": "progress",
+            "pct": 10
+          }
+        },
+        {
+          "id": "hx-intent-attack-surface-lab",
+          "title": "Intent Attack Surface (lab)",
+          "type": "lab",
+          "url": "https://app.hextree.io/lab/intent-attack-surface"
+        }
+      ]
+    },
+    {
+      "id": "mhl-android",
+      "name": "Mobile Hacking Lab",
+      "provider": "Mobile Hacking Lab",
+      "url": "https://www.mobilehackinglab.com/hacking-labs",
+      "primaryType": "lab",
+      "doneLabel": "Solved",
+      "typeLabels": {
+        "lab": [
+          "lab",
+          "labs"
+        ]
+      },
+      "items": [
+        {
+          "id": "mhl-cedar-claims",
+          "title": "Cedar Claims",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Investigate a document handoff between two Android apps and exploit a content provider's over-broad URI grant.",
+          "tags": [
+            "Incident Response",
+            "IPC",
+            "Log Analysis"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-off-hook",
+          "title": "Off Hook",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Chain intent-based inter-app trust flaws to make system_server read a protected flag (CVE-2026-49881).",
+          "tags": [
+            "IPC",
+            "Privilege Escalation",
+            "CVE-2026-49881"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-streambox",
+          "title": "StreamBox",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Exploit a 0-click video codec RCE in an Android video player app.",
+          "tags": [
+            "0-Click",
+            "RCE",
+            "CVE-2026-28618"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-inkfiles",
+          "title": "inkFiles",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Exploit a WebView flaw in a file-manager previewer to exfiltrate private files.",
+          "tags": [
+            "WebView",
+            "Local File Access"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-secure-notes",
+          "title": "Secure Notes",
+          "type": "lab",
+          "difficulty": "Beginner",
+          "description": "Crack the PIN of a notes app to reveal hidden secrets.",
+          "tags": [
+            "Reverse Engineering",
+            "PIN Bypass"
+          ],
+          "initial": {
+            "status": "progress"
+          }
+        },
+        {
+          "id": "mhl-strings",
+          "title": "Strings",
+          "type": "lab",
+          "difficulty": "Beginner",
+          "description": "Find a hidden string embedded inside an Android application.",
+          "tags": [
+            "Reverse Engineering",
+            "Static Analysis"
+          ],
+          "initial": {
+            "status": "progress"
+          }
+        },
+        {
+          "id": "mhl-food-store",
+          "title": "Food Store",
+          "type": "lab",
+          "difficulty": "Beginner",
+          "description": "Exploit a classic SQL injection vulnerability in an Android retail app.",
+          "tags": [
+            "SQL Injection"
+          ]
+        },
+        {
+          "id": "mhl-guess-me",
+          "title": "Guess Me",
+          "type": "lab",
+          "difficulty": "Beginner",
+          "description": "Weaponize deep links to extract data from a vulnerable Android app.",
+          "tags": [
+            "Deep Links",
+            "Intent Hijacking"
+          ],
+          "initial": {
+            "status": "progress"
+          }
+        },
+        {
+          "id": "mhl-document-viewer",
+          "title": "Document Viewer",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Achieve remote code execution through a vulnerable Android document viewer.",
+          "tags": [
+            "RCE",
+            "Path Traversal"
+          ]
+        },
+        {
+          "id": "mhl-post-board",
+          "title": "Post Board",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Exploit a misconfigured WebView to steal session tokens and escalate.",
+          "tags": [
+            "WebView",
+            "XSS"
+          ]
+        },
+        {
+          "id": "mhl-config-editor",
+          "title": "Config Editor",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Inject commands through an Android config editor to reach code execution.",
+          "tags": [
+            "RCE",
+            "Code Injection"
+          ]
+        },
+        {
+          "id": "mhl-iot-connect",
+          "title": "IOT Connect",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Exploit an exposed broadcast receiver in a smart-home companion app.",
+          "tags": [
+            "IPC",
+            "Broadcast Receiver"
+          ]
+        },
+        {
+          "id": "mhl-cyclic-scanner",
+          "title": "Cyclic Scanner",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Abuse an unprotected Service component to hijack app functionality.",
+          "tags": [
+            "IPC",
+            "Service Exploitation"
+          ]
+        },
+        {
+          "id": "mhl-tokenbleed",
+          "title": "TokenBleed",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Steal crypto-exchange tokens via a chained WebView attack.",
+          "tags": [
+            "WebView",
+            "Token Theft"
+          ]
+        },
+        {
+          "id": "mhl-tide-lock",
+          "title": "Tide Lock",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Recover a hidden flag inside a hardened password manager application.",
+          "tags": [
+            "CTF",
+            "Cryptography"
+          ]
+        },
+        {
+          "id": "mhl-parse-pwn",
+          "title": "Parse & Pwn",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Find a hidden flag by exploiting a parsing bug inside a markdown app.",
+          "tags": [
+            "CTF",
+            "Parsing Bug"
+          ]
+        },
+        {
+          "id": "mhl-nexmart",
+          "title": "NexMart",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Exploit insecure API calls in a React Native retail application.",
+          "tags": [
+            "React Native",
+            "API Security"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-arena-companion",
+          "title": "Arena Companion",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Exfiltrate data from an AI strategy coach widget with insecure data handling.",
+          "tags": [
+            "AI Security",
+            "Data Exfiltration"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-nosqlarly",
+          "title": "NoSQLarly",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Inject NoSQL queries into a private research notes application.",
+          "tags": [
+            "NoSQL Injection"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-notekeeper",
+          "title": "Notekeeper",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Exploit a real buffer overflow in an Android native notes application.",
+          "tags": [
+            "Buffer Overflow",
+            "Memory Corruption"
+          ]
+        },
+        {
+          "id": "mhl-runtime-toad",
+          "title": "Runtime Toad",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Achieve code execution by exploiting a Unity game engine vulnerability.",
+          "tags": [
+            "RCE",
+            "Unity Engine"
+          ]
+        },
+        {
+          "id": "mhl-translate-me",
+          "title": "Translate Me",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Chain a buffer overflow all the way to arbitrary command execution.",
+          "tags": [
+            "Buffer Overflow",
+            "RCE"
+          ]
+        },
+        {
+          "id": "mhl-secure-vault",
+          "title": "Secure Vault",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Penetrate a hardened enterprise employee portal through layered bypasses.",
+          "tags": [
+            "Hardened App",
+            "Bypass"
+          ],
+          "isNew": true
+        },
+        {
+          "id": "mhl-kyc-me-if-you-can",
+          "title": "KYC Me If You Can",
+          "type": "lab",
+          "difficulty": "Advanced",
+          "description": "Bypass ML-based face recognition inside a KYC identity verification app.",
+          "tags": [
+            "Biometric Bypass",
+            "AI Security"
+          ]
+        },
+        {
+          "id": "mhl-airsecure",
+          "title": "AirSecure",
+          "type": "lab",
+          "difficulty": "Intermediate",
+          "description": "Find security flaws in an Android mobile boarding pass and wallet application.",
+          "tags": [
+            "PKPass",
+            "Wallet Security"
+          ],
+          "isNew": true
+        }
+      ]
+    }
+  ]
+}

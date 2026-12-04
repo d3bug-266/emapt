@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in user can read and write only their own data.
+    match /users/{uid}/data/{doc} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if request.auth != null && request.auth.uid == uid
+                   && request.resource.data.keys().hasOnly(['payload', 'rev', 'updatedAt', 'updatedBy'])
+                   && request.resource.data.payload is string
+                   && request.resource.data.payload.size() < 900000;
+    }
+    match /{document=**} { allow read, write: if false; }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "emapt-tracker",
+  "productName": "eMAPT Tracker",
+  "version": "1.0.0",
+  "description": "eMAPT, Hextree and Mobile Hacking Lab progress tracker (website with Google sign-in and cross-device sync)",
+  "author": "eMAPT Tracker",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/copy-fonts.js",
+    "test": "vitest run",
+    "sounds": "node scripts/make-sounds.js",
+    "build": "node scripts/copy-fonts.js && node scripts/build-web.js",
+    "build:web": "node scripts/build-web.js",
+    "serve": "node scripts/serve-web.js",
+    "serve:web": "node scripts/serve-web.js"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "esbuild": "^0.25.12",
+    "firebase": "^11.10.0",
+    "vitest": "^3.0.0"
+  }
+}

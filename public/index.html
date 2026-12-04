@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="referrer" content="no-referrer">
+  <title>eMAPT Tracker</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Primary">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">eMAPT Tracker</span>
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-foot" id="sideFoot"></div>
+    </aside>
+    <main class="content" id="main" tabindex="-1"><div class="boot" id="boot">Loading…</div></main>
+  </div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+  <noscript><p style="padding:24px">eMAPT Tracker needs JavaScript.</p></noscript>
+  <script>window.SOUND_BASE = 'assets/sounds/'; window.EMAPT_VERSION = '1.0.0';</script>
+  <script src="shared/core.js"></script>
+  <script src="shared/store-core.js"></script>
+  <script src="shared/scheduler-core.js"></script>
+  <script src="shared/service.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="backend.js"></script>
+  <script src="web-boot.js"></script>
+</body>
+</html>
